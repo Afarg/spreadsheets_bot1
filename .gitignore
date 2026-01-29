@@ -1,0 +1,7 @@
+# secrets
+.env
+service_account.json
+
+# python cache
+__pycache__/
+*.pyc
